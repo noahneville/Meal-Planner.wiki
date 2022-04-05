@@ -8,3 +8,6 @@ variable names:
 * dietRestrictions - an array of all selected dietary restrictions
 * recipeData - the object returned from Edemam API call
 * wineData - the object returned from Spoonacular API call 
+
+
+spoonacular key d2130512b2d04807b0aefd43f5d70f29
