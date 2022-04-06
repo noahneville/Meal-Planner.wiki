@@ -13,5 +13,6 @@ variable names:
 spoonacular key d2130512b2d04807b0aefd43f5d70f29
 
 Edamam codes
-var apiID = "d1e52e14";
-var apiKey = "cd5289aff6cb193787a2baa6b251ec23";
+app_id=d1e52e14
+app_key=cd5289aff6cb193787a2baa6b251ec23
+apiUrl = "https://api.edamam.com/search?app_id=d1e52e14&app_key=cd5289aff6cb193787a2baa6b251ec23&q=pizza)//needs updated link
