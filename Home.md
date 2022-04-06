@@ -11,3 +11,7 @@ variable names:
 
 
 spoonacular key d2130512b2d04807b0aefd43f5d70f29
+
+Edamam codes
+var apiID = "d1e52e14";
+var apiKey = "cd5289aff6cb193787a2baa6b251ec23";
